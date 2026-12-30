@@ -9,3 +9,5 @@ Firmware is KMK on CircuitPython—no compiling required, just edit and save. Fl
 The default gamepad layout maps 1–5, Q–T, and A–F with SPACE and KC.MUTE on the encoder click, alongside a RAINBOW wave capped at val_limit=100. Check direct_pins and num_pixels in code.py via Thonny or Mu Editor if you need to debug.
 
 Licensed under the MIT License—fork it, tweak it, and build your own.
+
+Good Website I got help from "https://www.tinkercad.com" (learnt basic cad modelling) and "claude.com" (for testing and automating certain tasks).
