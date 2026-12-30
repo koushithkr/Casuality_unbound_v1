@@ -10,4 +10,4 @@ The default gamepad layout maps 1–5, Q–T, and A–F with SPACE and KC.MUTE o
 
 Licensed under the MIT License—fork it, tweak it, and build your own.
 
-Good Website I got help from "https://www.tinkercad.com" (learnt basic cad modelling) and "claude.com" (for testing and automating certain tasks).
+Good Website I got help from "https://www.tinkercad.com" (learnt basic cad modelling) and "claude.ai" (for testing and automating certain tasks).
